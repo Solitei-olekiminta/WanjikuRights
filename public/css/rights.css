@@ -1,0 +1,195 @@
+/* ============================================================
+   GLOBAL STYLES
+   ============================================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background: #f3f6fa;
+    color: #333;
+    line-height: 1.7;
+}
+
+/* ============================================================
+   HERO SECTION
+   ============================================================ */
+.hero-rights {
+    background: linear-gradient(135deg, #007b2d, #00541f); /* Kenyan green gradient */
+    color: white;
+    padding: 120px 20px;
+    text-align: center;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.2);
+}
+
+.hero-rights .hero-title {
+    font-size: 3.6rem;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.hero-rights .hero-subtitle {
+    font-size: 1.5rem;
+    margin-top: 10px;
+    opacity: 0.9;
+}
+
+/* ============================================================
+   INTRO SECTION
+   ============================================================ */
+.rights-intro {
+    background: #e3f2fd; /* Soft sky blue */
+    padding: 45px;
+    text-align: center;
+    color: #0d47a1;
+    margin: 40px auto;
+    max-width: 900px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    animation: fadeInUp 1s ease-out forwards;
+}
+
+/* ============================================================
+   SECTION TITLES
+   ============================================================ */
+.section-title {
+    font-size: 2.3rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    position: relative;
+}
+
+.section-title::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 4px;
+    background: #ff5722;
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+/* ============================================================
+   ACCORDION CONTAINER
+   ============================================================ */
+.rights-accordion {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* ============================================================
+   ACCORDION ITEMS
+   ============================================================ */
+.accordion-item {
+    background: white;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    overflow: hidden;
+    animation: fadeInUp 0.7s ease-out forwards;
+    opacity: 0;
+}
+
+/* BUTTON (TITLE) */
+.accordion-btn {
+    width: 100%;
+    background: #0066cc; /* Blue theme */
+    color: white;
+    text-align: left;
+    padding: 18px;
+    font-size: 1.25rem;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    outline: none;
+    transition: 0.3s;
+    letter-spacing: 0.5px;
+    position: relative;
+}
+
+/* Button Hover Effect */
+.accordion-btn:hover {
+    background: #004a93;
+}
+
+/* Arrow Icon */
+.accordion-btn::after {
+    content: "▼";
+    position: absolute;
+    right: 20px;
+    top: 18px;
+    font-size: 1rem;
+    transition: transform 0.3s;
+}
+
+/* Rotate arrow when active */
+.accordion-btn.active::after {
+    transform: rotate(-180deg);
+}
+
+/* ============================================================
+   CONTENT BOX
+   ============================================================ */
+.accordion-content {
+    background: #f9fbff;
+    max-height: 0;
+    overflow: hidden;
+    padding: 0 18px;
+    transition: max-height 0.4s ease-out, padding 0.3s ease-out;
+}
+
+/* Open content styling */
+.accordion-content.open {
+    padding: 18px;
+}
+
+/* Paragraph Text */
+.accordion-content p {
+    font-size: 1.1rem;
+    color: #444;
+}
+
+/* List items inside content */
+.accordion-content ul {
+    margin-top: 10px;
+    padding-left: 20px;
+}
+
+.accordion-content li {
+    margin-bottom: 8px;
+    font-size: 1.1rem;
+}
+
+/* ============================================================
+   ANIMATIONS
+   ============================================================ */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ============================================================
+   RESPONSIVE DESIGN
+   ============================================================ */
+@media (max-width: 768px) {
+    .hero-rights .hero-title {
+        font-size: 2.5rem;
+    }
+    .rights-intro {
+        padding: 30px;
+    }
+    .accordion-btn {
+        font-size: 1.1rem;
+        padding: 15px;
+    }
+}

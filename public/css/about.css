@@ -1,0 +1,318 @@
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background: #f1f4f8; /* Light grey background for contrast */
+    color: #333;
+    line-height: 1.7;
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(135deg, #007b2d, #00541f); /* Kenya flag inspired blues */
+    color: white;
+    padding: 120px 20px; /* Increase the padding for better spacing */
+    text-align: center;
+    box-shadow:  0 12px 35px rgba(0,0,0,0.2); 
+}
+
+.hero-title {
+    font-size: 4.5rem; /* Slightly larger title for better impact */
+    font-weight: 700;
+    margin-bottom: 20px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.hero-subtitle {
+    font-size: 1.8rem; /* Larger subtitle for emphasis */
+    font-weight: 300;
+    margin-top: 10px;
+    line-height: 1.6;
+}
+
+/* Section Titles */
+.section-title {
+    font-size: 2.6rem; /* Slightly bigger for visibility */
+    color: #333;
+    font-weight: 700;
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.section-title::before {
+    content: "";
+    display: block;
+    width: 60px; /* Adjust to be a little longer */
+    height: 4px; /* Thicker line for style */
+    background: #FF5722; /* Kenyan flag red */
+    margin: 10px auto 0;
+}
+
+/* About Content Sections */
+.about-content {
+    padding: 60px 20px; /* More padding for spacious feel */
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: #ffffff; /* White background for the content section */
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1); /* Shadow for depth */
+}
+
+.intro, .background, .future-vision {
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+.intro p, .background p, .future-vision p {
+    font-size: 1.2rem; /* Slightly larger for readability */
+    color: #555; /* Softer grey for less strain on eyes */
+    margin-top: 10px;
+}
+
+/* Cards Section (Mission, Key Features, etc.) */
+.cards-section {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+
+.card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    flex: 1;
+    min-width: 250px;
+    transition: all 0.3s ease-in-out;
+}
+
+.card h3 {
+    font-size: 1.8rem;
+    color: #333;
+    margin-bottom: 20px;
+    font-weight: 700;
+    text-transform: capitalize;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 6px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.card ul li {
+    margin-bottom: 12px;
+    font-size: 1.1rem;
+    color: #666;
+    position: relative;
+}
+
+.card ul li::before {
+    content: '✓';
+    position: absolute;
+    left: -25px;
+    color: #FF5722; /* Red color to match section titles */
+}
+
+/* Values Section */
+.values-audience {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+
+.card-target-audience, .card-core-values {
+    flex: 1;
+    min-width: 250px;
+}
+
+.card-core-values ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.card-core-values li {
+    font-size: 1.1rem;
+    margin-bottom: 12px;
+    color: #666;
+    position: relative;
+}
+
+.card-core-values li::before {
+    content: '✓';
+    position: absolute;
+    left: -25px;
+    color: #00796b; /* Teal to match the Kenyan flag's green */
+}
+
+/* Animations */
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.intro, .background, .future-vision {
+    animation: fadeInUp 1s ease-out forwards;
+}
+
+.cards-section .card {
+    animation: fadeInUp 1s ease-out forwards;
+    opacity: 0;
+    animation-delay: 0.5s;
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2.8rem;
+    }
+
+    .section-title {
+        font-size: 2.2rem;
+    }
+
+    .cards-section {
+        flex-direction: column;
+    }
+
+    .card {
+        min-width: 100%;
+        margin-bottom: 20px;
+    }
+}
+
+
+/* ===========================================================
+   SECTION BACKGROUND COLORS (NEW COLORS ADDED)
+   Each section now has a unique background color with 
+   strong contrast for readability.
+   =========================================================== */
+
+/* INTRO SECTION */
+.intro {
+    background: #E3F2FD; /* Light sky blue */
+    padding: 40px;
+    border-radius: 12px;
+    color: #0D47A1; /* Dark blue for contrast */
+    margin-bottom: 40px;
+    /* NEW: subtle shadow */
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+/* CARDS SECTION (MISSION + KEY FEATURES) */
+.cards-section .mission-goals {
+    background: #FFF3E0; /* Soft orange-cream */
+    color: #E65100; /* Deep orange for text contrast */
+}
+
+.cards-section .key-features {
+    background: #E8F5E9; /* Light green */
+    color: #1B5E20; /* Deep forest green for contrast */
+}
+
+/* BACKGROUND SECTION */
+.background {
+    background: #FCE4EC; /* Soft rose pink */
+    padding: 40px;
+    border-radius: 12px;
+    color: #C2185B; /* Strong pink for visibility */
+    margin-bottom: 40px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+/* VALUES & AUDIENCE */
+.values-audience .target-audience {
+    background: #E0F7FA; /* Light aqua blue */
+    color: #006064; /* Deep teal for strong readability */
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.values-audience .core-values {
+    background: #FFF8E1; /* Light yellow cream */
+    color: #FF6F00; /* Bold amber for good contrast */
+    padding: 30px;
+    border-radius: 12px;
+}
+
+/* FUTURE VISION SECTION */
+.future-vision {
+    background: #F3E5F5; /* Soft lavender */
+    padding: 40px;
+    border-radius: 12px;
+    color: #6A1B9A; /* Deep purple for contrast */
+    margin-bottom: 40px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+
+/* ===========================================================
+   TEXT VISIBILITY IMPROVEMENTS
+   Increasing font weight for contrast
+   =========================================================== */
+
+.intro p, 
+.background p, 
+.future-vision p,
+.target-audience p {
+    font-weight: 500; /* More readable against colored backgrounds */
+    font-size: 1.15rem;
+}
+
+.card h3 {
+    font-weight: 800; /* Bolder headings for colored cards */
+}
+
+.card ul li {
+    font-weight: 600;
+}
+
+/* Checkmark colors adjusted for visibility */
+.mission-goals ul li::before {
+    color: #E65100; /* Orange checkmark */
+}
+
+.key-features ul li::before {
+    color: #1B5E20; /* Green checkmark */
+}
+
+.core-values li::before {
+    color: #FF6F00; /* Amber checkmark */
+}
+
+/* ===========================================================
+   SMOOTHER CARD SHADOWS ON COLOR SECTIONS
+   =========================================================== */
+
+.card {
+    box-shadow: 0 4px 18px rgba(0,0,0,0.12);
+    border: none;
+}

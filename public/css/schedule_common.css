@@ -1,0 +1,68 @@
+/* Page Hero */
+.page-hero {
+    background: linear-gradient(to right, #0d6efd, #6f42c1);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+/* Main Content Box */
+.content-box {
+    padding: 40px 12%;
+}
+
+/* Intro Highlight */
+.intro {
+    background: #eef5ff;
+    padding: 15px;
+    border-left: 4px solid #0d6efd;
+    margin-bottom: 25px;
+    border-radius: 6px;
+}
+
+/* Simple Lists */
+.simple-list li {
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+
+/* Oath Cards */
+.oath-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.oath-card {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    text-align: left;
+    transition: 0.25s;
+}
+
+.oath-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Dual Grid For 4th Schedule */
+.dual-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.side-box {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.2s;
+}
+
+.side-box:hover {
+    transform: translateY(-6px);
+}

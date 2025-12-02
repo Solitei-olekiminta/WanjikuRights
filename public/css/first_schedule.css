@@ -1,0 +1,39 @@
+.page-hero {
+    background: linear-gradient(to right, #0d6efd, #6f42c1);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.county-list {
+    padding: 40px 10%;
+}
+
+.intro {
+    background: #eef5ff;
+    padding: 15px;
+    border-left: 4px solid #0d6efd;
+    margin-bottom: 25px;
+    border-radius: 6px;
+}
+
+.counties-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+.county-card {
+    background: #ffffff;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: 0.25s;
+}
+
+.county-card:hover {
+    transform: translateY(-5px);
+    background: #f8f9fa;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
